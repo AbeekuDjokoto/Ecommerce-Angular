@@ -63,8 +63,23 @@
               "allowedHosts": []
             },
             "ssr": {
-              "entry": "src/server.ts"
-            }
+              "entry": "src/server.ts",
+              "experimentalPlatform": "node"
+            },
+            "externalDependencies": [
+              "express",
+              "express-serve-static-core",
+              "serve-static",
+              "send",
+              "body-parser",
+              "content-disposition",
+              "cookie-signature",
+              "etag",
+              "parseurl",
+              "router",
+              "mime-types",
+              "iconv-lite"
+            ]
           },
           "configurations": {
             "production": {
